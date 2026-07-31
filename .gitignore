@@ -1,0 +1,82 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Build output
+dist
+dist-ssr
+build
+*.local
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Vercel
+.vercel
+
+# Testing
+coverage
+.nyc_output
+
+# Footage assets (large files)
+# Uncomment these if you want to exclude video files from Git
+# Recommended: Use Git LFS or host videos on CDN
+public/footage/*.mp4
+public/footage/*.webm
+public/footage/*.mov
+public/footage/*.avi
+public/footage/rock/*.webp
+public/footage/rock/*.png
+public/footage/rock/*.jpg
+public/footage/rock/*.jpeg
+
+# Keep README and poster images
+!public/footage/README.md
+!public/footage/*-poster.jpg
+!public/footage/*-poster.png
+
+# Temporary files
+*.tmp
+*.temp
+.cache
+.parcel-cache
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+
